@@ -22,7 +22,8 @@ Adding unit tests?
 Unit tests for GIFT in pyslet
 
 ***
-# Update Nov 29, 2016
+# Pyslet supported standards and integrating GIFT support into Pyslet 
+(Update Nov 29, 2016)
 [https://pyslet.readthedocs.io/en/latest/](https://pyslet.readthedocs.io/en/latest/)
 
 How many formats does pyslet support?
