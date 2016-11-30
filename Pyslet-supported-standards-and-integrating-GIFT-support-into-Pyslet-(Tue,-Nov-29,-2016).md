@@ -46,6 +46,6 @@ This GIFT to QTI 1.2 [converter](https://github.com/csev/gift2qti) doesn't seem 
 
 I could add this conversion in python.
 
-__Propose adding GIFT to pyslet, or use pyslet data structures with other formats in separate package.__
+_Propose adding GIFT to pyslet, or use pyslet data structures with other formats in separate package._
 
 I submitted [pyslet issue 59](https://github.com/swl10/pyslet/issues/59) to propose adding GIFT support to Pyslet.
