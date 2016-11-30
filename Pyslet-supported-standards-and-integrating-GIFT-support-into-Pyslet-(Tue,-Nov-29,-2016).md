@@ -9,10 +9,10 @@ IMS Global Learning Consortium [Specifications](https://pyslet.readthedocs.io/en
 * IMS QTI version 2.1 This module implements version 2.1 of the specification in anticipation of the finalization of the specification by the consortium. [pyslet.qtiv2]
 * IMS Basic Learning Tools Interoperability (BLTI, or just the general name LTI) [ToolProviderApp, pyslet.imsbltiv1p0]
 Implementing LTI requires some data storage to persist information between HTTP requests. This module is written using Pyslet’s own data access layer, based on the concepts of OData.
-* OData, a data access protocol. OData is not an essential part of supporting the Standards for Learning, Education and Training (SLET) that gives pyslet its name, though I have actively promoted its use in these communities. As technical standards move towards using REST-ful web services it makes sense to converge around some common patterns for common use cases. [pyslet.odata2]
+* OData, a data access protocol. OData is not an essential part of supporting the Standards for Learning, Education and Training (SLET) that gives pyslet its name, though I have actively promoted its use in these communities. As technical standards move towards using REST-ful web services it makes sense to converge around some common patterns for common use cases. [pyslet.odata2]    
 Pyslet OData [posts](https://swl10.blogspot.ca/search/label/OData)
 * Hypertext Transfer Protocol (RFC2616)
-This sub-package defines functions and classes for working with HTTP as defined by (RFC2616)[http://www.ietf.org/rfc/rfc2616.txt] and (RFC2617)[http://www.ietf.org/rfc/rfc2617.txt] [pyslet.http.*]
+This sub-package defines functions and classes for working with HTTP as defined by (RFC2616)[http://www.ietf.org/rfc/rfc2616.txt] and (RFC2617)[http://www.ietf.org/rfc/rfc2617.txt] [pyslet.http.*]    
 swl10 blog post on (basic auth ssl for pyslet)[https://swl10.blogspot.ca/2014/11/basic-authentication-ssl-and-pyslets.html] .   
 The purpose of this module is to expose some of the basic constructs (including the synax of protocol components) to allow them to be used normatively in other contexts. The module also contains a functional HTTP client designed to support non-blocking and persistent HTTP client operations.
 * Utility modules not specific in domain of LET, for interface with Python standard libraries: WSGI, XML, HTML, URI - RFC2396, Uniform Resource Names RFC2141, Atom Syndication Format RFC4287, Atom Publishing Protocol RFC5023, ISO 8601 Dates and Times, Unicode Characters, Streams, File System Abstraction.
