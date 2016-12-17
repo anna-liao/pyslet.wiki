@@ -31,3 +31,15 @@ pyslet/gift/questions.py
 
 I guess I'm unsure on the best practice to implement a new class that follows the same structure for QTI, since QTI is so much more complex than GIFT.
 
+***
+
+unittest for QTI 2.1, [test_boolean](https://github.com/swl10/pyslet/blob/master/unittests/test_imsqtiv2p1.py#L104)
+
+(GIFT True False question format)[https://docs.moodle.org/32/en/GIFT_format#True-false]
+
+If I write a gift.test_boolean, would I check for {T} or T?  It would depend on how the text file is parsed.
+
+
+
+
+
