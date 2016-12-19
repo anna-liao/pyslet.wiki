@@ -39,6 +39,14 @@ unittest for QTI 2.1, [test_boolean](https://github.com/swl10/pyslet/blob/master
 
 If I write a gift.test_boolean, would I check for {T} or T?  It would depend on how the text file is parsed.
 
+***
+
+(Dec 19, 2016)
+
+Examining structure of QTI multiple choice question.  [Here](https://www.imsglobal.org/question/qtiv2p2/examples/items/choice.xml) is a multiple choice question with one correct response from the QTI v2.2 spec.  In the exam, the response selection is a radio button.
+
+[Here](https://www.imsglobal.org/question/qtiv2p2/examples/items/choice_multiple.xml) is a multiple choice question with multiple correct responses.  There is multiple cardinality, and correct value could be more than one value.  Response selection is in the form of check boxes.
+
 
 
 
