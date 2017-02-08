@@ -1,8 +1,12 @@
-1. Purpose
-2. Source code description
+1. What is Pyslet?
+2. What is GIFT?
+3. Why add GIFT support to Pyslet?
+4. Description of code
 
-# Purpose
-Overview of source code in [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support)
+# What is Pyslet?
 
-# Source code description
-tbd
+# What is GIFT?
+
+# Why add GIFT support to Pyslet?
+
+# Description of code
