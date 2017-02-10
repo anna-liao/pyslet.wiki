@@ -23,4 +23,4 @@ I am working on parsing true/false. See [test_true_false()](https://github.com/a
 
 `::Q1:: 1+1=2 {T}`
 
-That is a valid Moodle GIFT format.  The issue is that until the parser gets to last brackets '{T}', it's not apparent that it is a true/false vs multiple choice.  In multiple choice, = is that tag for a correct response.  So I think the parser logic needs to be modified to take in the whole question, and then identify what type of question it is.  That would be a different parser logic than the pyslet XML parser which an rely on tags.
+That is a valid Moodle GIFT format.  The issue is that until the parser gets to last brackets '{T}', it's not apparent that it is a true/false vs multiple choice.  In multiple choice, = is that tag for a correct response.  So I think the parser logic needs to be modified to take in the whole question, and then identify what type of question it is.  That would be a different parser logic than the pyslet XML parser which can rely on tags.
