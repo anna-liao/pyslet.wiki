@@ -1,13 +1,13 @@
 ## Issue 1: type error in Travis CI, but not manual tox
-I am having issues with this function call: https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py#L410. In manual tox on my MacOS, test_base() passes
-However, in Travis CI, it complains about needing a bytes input, not str input
+I am having issues with this function call: https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py#L410. In manual tox on my MacOS, test_base() passes.
+However, in Travis CI, it complains about needing a bytes input, not str input.
 When I trace that error, it comes down to this call in pyslet.vfs.py: https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/vfs.py#L963
 
 `os.sep` is a `<str>`
 
 When I change that definition to: `sep = os.sep.encode()`
 
-This makes sep a bytes type. However, then it doesn't pass my manual tox.
+This makes `sep` a bytes type. However, then it doesn't pass my manual tox.
 And also, vfs.py is from the original pyslet modules that I haven't modified
 so it really should just be `sep = os.sep`, not `sep = os.sep.encode()`,
 but I don't know why it triggers a type error.
