@@ -28,10 +28,9 @@ _The specification consists of a data model that defines the structure of questi
 The [GIFT format](https://docs.moodle.org/32/en/GIFT_format) is a markup language for tests in the Moodle open source learning platform.
 
 # Why add GIFT support to Pyslet?
+The overall goal of developing conversion between different quiz formats is to make it easier for an educator to move, copy, or backup their course materials amongst multiple learning platforms.  Parsing a GIFT format to conform to the Pyslet structures will facilitate porting of course materials between LMS QTI supported platforms and Moodle.  
 
-QTI is much more complex than GIFT.  The specification defines how the questions are displayed, how user interaction affects following questions displayed, and other features not specified in the GIFT format.
-
-Parsing a GIFT format to conform to the Pyslet structures will facilitate porting of course materials between LMS QTI supported platforms and Moodle.  This would make it easier for an educator to move, copy, or backup their course materials amongst multiple learning platforms.
+A challenge is that QTI is much more complex than GIFT.  The specification defines how the questions are displayed, how user interaction affects following questions displayed, and other features not specified in the GIFT format.
 
 # Description of code
 The two main directories that I have been adding code are [pyslet.gift](https://github.com/anna-liao/pyslet/tree/gift-support/pyslet/gift) and [unittests](https://github.com/anna-liao/pyslet/tree/gift-support/unittests).  Here is a list of files to look at:
