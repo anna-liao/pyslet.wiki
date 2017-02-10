@@ -17,3 +17,10 @@ I am working on reading in [readFile.txt](https://github.com/anna-liao/pyslet/bl
 
 ## Issue 3: validation
 I am currently working on adding a [schema](https://www.mediawiki.org/wiki/User:Miriya52/week10) for validation of the input, but I haven't figure out how the validation works in the system.  I need to figure out the right schema file format and how it feeds through the system.
+
+## Issue 4: parsing true/false
+I am working on parsing true/false. See [test_true_false()](https://github.com/anna-liao/pyslet/blob/gift-support-hack/unittests/test_gift_parser.py#L158).
+
+`::Q1:: 1+1=2 {T}`
+
+That is a valid Moodle GIFT format.  The issue is that until the parser gets to last brackets '{T}', it's not apparent that it is a true/false vs multiple choice.  In multiple choice, = is that tag for a correct response.  So I think the parser logic needs to be modified to take in the whole question, and then identify what type of question it is.  That would be a different parser logic than the pyslet XML parser which an rely on tags.
