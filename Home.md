@@ -1,8 +1,8 @@
-1. What is Pyslet?
-2. What is QTI?
-3. What is GIFT?
-4. Why add GIFT support to Pyslet?
-5. Description of code
+1. [What is Pyslet?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-pyslet)
+2. [What is QTI?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-qti)
+3. [What is GIFT?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-gift)
+4. [Why add GIFT support to Pyslet?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#why-add-gift-support-to-pyslet)
+5. [Description of code](https://github.com/anna-liao/pyslet/wiki/Home/_edit#description-of-code)
 
 # What is Pyslet?
 
@@ -25,11 +25,17 @@ _The IMS Question and Test Interoperability specification (QTI) defines a standa
 _The specification consists of a data model that defines the structure of questions, assessments and results from questions and assessments together with an XML data binding that essentially defines a language for interchanging questions and other assessment material._
 
 # What is GIFT?
+The [GIFT format](https://docs.moodle.org/32/en/GIFT_format) is a markup language for tests in the Moodle open source learning platform.
 
 # Why add GIFT support to Pyslet?
 
 QTI is much more complex than GIFT.  The specification defines how the questions are displayed, how user interaction affects following questions displayed, and other features not specified in the GIFT format.
 
-The GIFT format is a markup language that only defines the questions.  It does not define UI/UX or how the questions are displayed.
+Parsing a GIFT format to conform to the Pyslet structures will facilitate porting of course materials between LMS QTI supported platforms and Moodle.  This would make it easier for an educator to move, copy, or backup their course materials amongst multiple learning platforms.
 
 # Description of code
+The two main directories that I have been adding code are [pyslet.gift](https://github.com/anna-liao/pyslet/tree/gift-support/pyslet/gift) and [unittests](https://github.com/anna-liao/pyslet/tree/gift-support/unittests).  Here is a list of files to look at:
+* [pyslet.gift.structures](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/structures.py) defines the structures to store parsed data.  It follows the XML data object model, since QTI is an XML format.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/structures.py)
+* [pyslet.gift.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/parser.py) are the parsing functions that insert data to the structures.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/parser.py)
+* Under unittests, [test_gift_parser](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_parser.py) and [test_gift_structures](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py) are the primary files for development.  I generally adhere to a test-driven development approach, in which I write a unittest and work on parser and structures to pass the test.
+* The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing Travis CI.  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
