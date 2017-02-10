@@ -1,7 +1,7 @@
 ## Issue 1: type error in Travis CI, but not manual tox
-I am having issues with this function call: https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py#L410. In manual tox on my MacOS, test_base() passes.
+I am having issues with this [function call](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py#L410). In manual tox on my MacOS, test_base() passes.
 However, in Travis CI, it complains about needing a bytes input, not str input.
-When I trace that error, it comes down to this call in pyslet.vfs: https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/vfs.py#L963
+When I trace that error, it comes down to this call in [pyslet.vfs](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/vfs.py#L963).
 
 `os.sep` is a `<str>`
 
