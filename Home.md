@@ -33,6 +33,8 @@ The overall goal of developing conversion between different quiz formats is to m
 A challenge is that QTI is much more complex than GIFT.  The specification defines how the questions are displayed, how user interaction affects following questions displayed, and other features not specified in the GIFT format.
 
 # Description of code
+GIFT support for Pyslet is written in Python 3.5, with backwards compatibility for Python 2.6 and 2.7.
+
 The two main directories to which I have been adding code are [pyslet.gift](https://github.com/anna-liao/pyslet/tree/gift-support/pyslet/gift) and [unittests](https://github.com/anna-liao/pyslet/tree/gift-support/unittests).  Here are the files to look at:
 * [pyslet.gift.structures](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/structures.py) defines the structures to store parsed data.  It follows the XML data object model, since QTI is an XML format.  This module is adapted from [pyslet.xml.structures](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/structures.py), and is very similar because the concept is to parse a GIFT format to pyslet structures.
 * [pyslet.gift.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/parser.py) are the parsing functions that insert data to the structures.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/parser.py), and varies significantly in the parsing logic, because GIFT is not an XML format.
