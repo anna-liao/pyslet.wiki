@@ -18,7 +18,7 @@ Pyslet currently supports Python 2.6 and 2.7, with Python 3 support in progress.
 
 # What is QTI?
 
-From the Wikipedia page on [QTI](https://en.wikipedia.org/wiki/QTI):
+From the Wikipedia page about [QTI](https://en.wikipedia.org/wiki/QTI):
 
 _The IMS Question and Test Interoperability specification (QTI) defines a standard format for representation of assessment content and results, supporting the exchange of this material between authoring and delivery systems, repositories, and other learning management systems.  It is designed for interoperability between systems._ 
 
@@ -35,6 +35,6 @@ A challenge is that QTI is much more complex than GIFT.  The specification defin
 # Description of code
 The two main directories to which I have been adding code are [pyslet.gift](https://github.com/anna-liao/pyslet/tree/gift-support/pyslet/gift) and [unittests](https://github.com/anna-liao/pyslet/tree/gift-support/unittests).  Here are the files to look at:
 * [pyslet.gift.structures](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/structures.py) defines the structures to store parsed data.  It follows the XML data object model, since QTI is an XML format.  This module is adapted from [pyslet.xml.structures](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/structures.py), and is very similar because the concept is to parse a GIFT format to pyslet structures.
-* [pyslet.gift.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/parser.py) are the parsing functions that insert data to the structures.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/parser.py), and varies significantly in the parsing logic, because GIFT is not XML format.
+* [pyslet.gift.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/parser.py) are the parsing functions that insert data to the structures.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/parser.py), and varies significantly in the parsing logic, because GIFT is not an XML format.
 * Under unittests, [test_gift_parser](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_parser.py) and [test_gift_structures](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py) are the primary files for development.  I generally adhere to a test-driven development approach, in which I write a unittest and work on parser and structures to pass the test.
 * The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing [Travis CI](https://travis-ci.org/anna-liao/pyslet).  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
