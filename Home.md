@@ -43,7 +43,7 @@ The two main directories to which I have been adding code are [pyslet.gift](http
 * The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing [Travis CI](https://travis-ci.org/anna-liao/pyslet).  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
 
 # Current status
-(Updated Feb 14, 2017) GIFT parser can handle a basic well-formed and valid GIFT format multiple choice question.
+_(Updated Feb 14, 2017)_ GIFT parser can handle a basic well-formed and valid GIFT format multiple choice question.
 
 `//Comment line`  
 `::Question title`  
