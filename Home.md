@@ -3,6 +3,7 @@
 3. [What is GIFT?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-gift)
 4. [Why add GIFT support to Pyslet?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#why-add-gift-support-to-pyslet)
 5. [Description of code](https://github.com/anna-liao/pyslet/wiki/Home/_edit#description-of-code)
+6. [Current status](https://github.com/anna-liao/pyslet/wiki/Home/_edit#current-status)
 
 # What is Pyslet?
 
@@ -40,3 +41,18 @@ The two main directories to which I have been adding code are [pyslet.gift](http
 * [pyslet.gift.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/gift/parser.py) are the parsing functions that insert data to the structures.  This module is adapted from [pyslet.xml.parser](https://github.com/anna-liao/pyslet/blob/gift-support/pyslet/xml/parser.py), and varies significantly in the parsing logic, because GIFT is not an XML format.
 * Under unittests, [test_gift_parser](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_parser.py) and [test_gift_structures](https://github.com/anna-liao/pyslet/blob/gift-support/unittests/test_gift_structures.py) are the primary files for development.  I generally adhere to a test-driven development approach, in which I write a unittest and work on parser and structures to pass the test.
 * The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing [Travis CI](https://travis-ci.org/anna-liao/pyslet).  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
+
+# Current status
+(Updated Feb 14, 2017) GIFT parser can handle a basic well-formed and valid GIFT format multiple choice question.
+
+`//Comment line`
+`::Question title` 
+`:: Question {`
+`=A correct answer`
+`~Wrong answer1`
+`~Wrong answer2`
+`~Wrong answer3`
+`~Wrong answer4`
+`}`
+
+Next is supporting more types, as in this [section](https://docs.moodle.org/32/en/GIFT_format#Format_symbols).
