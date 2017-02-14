@@ -45,14 +45,14 @@ The two main directories to which I have been adding code are [pyslet.gift](http
 # Current status
 (Updated Feb 14, 2017) GIFT parser can handle a basic well-formed and valid GIFT format multiple choice question.
 
-`//Comment line`
-`::Question title` 
-`:: Question {`
-`=A correct answer`
-`~Wrong answer1`
-`~Wrong answer2`
-`~Wrong answer3`
-`~Wrong answer4`
-`}`
+`//Comment line`  
+`::Question title`  
+`:: Question {`  
+`=A correct answer`  
+`~Wrong answer1`  
+`~Wrong answer2`  
+`~Wrong answer3`  
+`~Wrong answer4`  
+`}`  
 
-Next is supporting more types, as in this [section](https://docs.moodle.org/32/en/GIFT_format#Format_symbols).
+Next is supporting more types, specifically using these [examples](https://docs.moodle.org/32/en/GIFT_format#Format_symbols) as test input.
