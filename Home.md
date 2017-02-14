@@ -1,9 +1,9 @@
-1. [What is Pyslet?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-pyslet)
-2. [What is QTI?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-qti)
-3. [What is GIFT?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#what-is-gift)
-4. [Why add GIFT support to Pyslet?](https://github.com/anna-liao/pyslet/wiki/Home/_edit#why-add-gift-support-to-pyslet)
-5. [Description of code](https://github.com/anna-liao/pyslet/wiki/Home/_edit#description-of-code)
-6. [Current status](https://github.com/anna-liao/pyslet/wiki/Home/_edit#current-status)
+1. [What is Pyslet?](https://github.com/anna-liao/pyslet/wiki#what-is-pyslet)
+2. [What is QTI?](https://github.com/anna-liao/pyslet/wiki#what-is-qti)
+3. [What is GIFT?](https://github.com/anna-liao/pyslet/wiki#what-is-gift)
+4. [Why add GIFT support to Pyslet?](https://github.com/anna-liao/pyslet/wiki#why-add-gift-support-to-pyslet)
+5. [Description of code](https://github.com/anna-liao/pyslet/wiki#description-of-code)
+6. [Current status](https://github.com/anna-liao/pyslet/wiki#current-status)
 
 # What is Pyslet?
 
