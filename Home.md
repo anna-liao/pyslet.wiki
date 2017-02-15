@@ -43,16 +43,6 @@ The two main directories to which I have been adding code are [pyslet.gift](http
 * The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing [Travis CI](https://travis-ci.org/anna-liao/pyslet).  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
 
 # Current status
-_(Updated Feb 14, 2017)_ GIFT parser can handle a basic well-formed and valid GIFT format multiple choice question.
+_(Updated Feb 15, 2017)_ GIFT parser can handle well-formed and valid GIFT format types: multiple choice, true-false, matching, fill-in-the-blank, numeric ranges.  See [examples](https://docs.moodle.org/32/en/GIFT_format#Format_symbols) as test input.
 
-`//Comment line`  
-`::Question title`  
-`:: Question {`  
-`=A correct answer`  
-`~Wrong answer1`  
-`~Wrong answer2`  
-`~Wrong answer3`  
-`~Wrong answer4`  
-`}`  
-
-Next is supporting more types, specifically using these [examples](https://docs.moodle.org/32/en/GIFT_format#Format_symbols) as test input.
+Next is nesting feedback in the response elements.
