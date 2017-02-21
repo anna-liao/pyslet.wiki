@@ -67,6 +67,47 @@ ompt>What does it say?</prompt> <simpleChoice identifier="ChoiceA">You must stay
 /choiceInteraction></itemBody> <responseProcessing template="http://www.imsglobal.org/question/qti_v2p2/r
 ptemplates/match_correct"/></assessmentItem>`
 
+***
+
+`d = structures.Document(base_uri='choice.xml')
+d.read()
+with open('choice.xml', 'rb') as f:
+	flines = f.read().splitlines()
+dlines = bytes(d).split(b'\n')`
+
+`>>> dlines`
+`[b'<?xml version="1.0" encoding="UTF-8"?>', b'<assessmentItem adaptive="false" identifier="choice" timeDe
+pendent="false" title="Unattended Luggage" xmlns="http://www.imsglobal.org/xsd/imsqti_v2p1" xmlns:xsi="ht
+tp://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqti_v2p1 htt
+p://www.imsglobal.org/xsd/qti/qtiv2p1/imsqti_v2p1.xsd"><responseDeclaration baseType="identifier" cardina
+lity="single" identifier="RESPONSE"><correctResponse><value>ChoiceA</value></correctResponse></responseDe
+claration> <outcomeDeclaration baseType="float" cardinality="single" identifier="SCORE"><defaultValue><va
+lue>0</value></defaultValue></outcomeDeclaration> <itemBody><p>Look at the text in the picture.</p> <p><i
+mg alt="NEVER LEAVE LUGGAGE UNATTENDED" src="images/sign.png"/></p> <choiceInteraction maxChoices="1" res
+ponseIdentifier="RESPONSE" shuffle="false"><prompt>What does it say?</prompt> <simpleChoice identifier="C
+hoiceA">You must stay with your luggage at all times.</simpleChoice> <simpleChoice identifier="ChoiceB">D
+o not let someone else look after your luggage.</simpleChoice> <simpleChoice identifier="ChoiceC">Remembe
+r your luggage when you leave.</simpleChoice></choiceInteraction></itemBody> <responseProcessing template
+="http://www.imsglobal.org/question/qti_v2p1/rptemplates/match_correct"/></assessmentItem>']`
+
+`>>> flines`
+
+`[b'<!--', b' Thie example adapted from the PET Handbook, copyright University of Cambridge ESOL Examinati
+ons ', b'-->', b'<assessmentItem xmlns="http://www.imsglobal.org/xsd/imsqti_v2p1" xmlns:xsi="http://www.w
+3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqti_v2p1 http://www.im
+sglobal.org/xsd/qti/qtiv2p1/imsqti_v2p1.xsd" identifier="choice" title="Unattended Luggage" adaptive="fal
+se" timeDependent="false">', b'<responseDeclaration identifier="RESPONSE" cardinality="single" baseType="
+identifier">', b'<correctResponse>', b'<value>ChoiceA</value>', b'</correctResponse>', b'</responseDeclar
+ation>', b'<outcomeDeclaration identifier="SCORE" cardinality="single" baseType="float">', b'<defaultValu
+e>', b'<value>0</value>', b'</defaultValue>', b'</outcomeDeclaration>', b'<itemBody>', b'<p>Look at the t
+ext in the picture.</p>', b'<p>', b'<img src="images/sign.png" alt="NEVER LEAVE LUGGAGE UNATTENDED"/>', b
+'</p>', b'<choiceInteraction responseIdentifier="RESPONSE" shuffle="false" maxChoices="1">', b'<prompt>Wh
+at does it say?</prompt>', b'<simpleChoice identifier="ChoiceA">You must stay with your luggage at all ti
+mes.</simpleChoice>', b'<simpleChoice identifier="ChoiceB">Do not let someone else look after your luggag
+e.</simpleChoice>', b'<simpleChoice identifier="ChoiceC">Remember your luggage when you leave.</simpleCho
+ice>', b'</choiceInteraction>', b'</itemBody>', b'<responseProcessing template="http://www.imsglobal.org/
+question/qti_v2p1/rptemplates/match_correct"/>', b'</assessmentItem>']`
+
 
 
 
