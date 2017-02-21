@@ -69,13 +69,14 @@ ptemplates/match_correct"/></assessmentItem>`
 
 ***
 
-`d = structures.Document(base_uri='choice.xml')
-d.read()
-with open('choice.xml', 'rb') as f:
-	flines = f.read().splitlines()
-dlines = bytes(d).split(b'\n')`
+    d = structures.Document(base_uri='choice.xml')
+    d.read()
+    with open('choice.xml', 'rb') as f:
+	    flines = f.read().splitlines()
+    dlines = bytes(d).split(b'\n')`
 
 `>>> dlines`
+
 `[b'<?xml version="1.0" encoding="UTF-8"?>', b'<assessmentItem adaptive="false" identifier="choice" timeDe
 pendent="false" title="Unattended Luggage" xmlns="http://www.imsglobal.org/xsd/imsqti_v2p1" xmlns:xsi="ht
 tp://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqti_v2p1 htt
