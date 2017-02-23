@@ -43,6 +43,9 @@ The two main directories to which I have been adding code are [pyslet.gift](http
 * The branch [gift-support](https://github.com/anna-liao/pyslet/tree/gift-support) is always "presentable" and passing [Travis CI](https://travis-ci.org/anna-liao/pyslet).  The branch [gift-support-hack](https://github.com/anna-liao/pyslet/tree/gift-support-hack) is where I develop the latest functions.  When gift-support-hack is in a good state, I merge it back to gift-support.
 
 # Current status
-_(Updated Feb 15, 2017)_ GIFT parser can handle well-formed and valid GIFT format types: multiple choice, true-false, matching, fill-in-the-blank, numeric ranges.  See [examples](https://docs.moodle.org/32/en/GIFT_format#Format_symbols) as test input.
+_(Updated Feb 23, 2017)_ Bi-directional support for well-formed and valid GIFT format types.  Note the following unittests that are now passing:
+* [test_gift_parser.test_generate_gift()](https://github.com/anna-liao/pyslet/blob/gift-support-hack/unittests/test_gift_parser.py#L191) that generates GIFT format text from pyslet structures.
+* [test_gift_parser.test_document()](https://github.com/anna-liao/pyslet/blob/gift-support-hack/unittests/test_gift_parser.py#L98), and [test_gift_structures.DocumentTests](https://github.com/anna-liao/pyslet/blob/gift-support-hack/unittests/test_gift_structures.py#L387) for passing unittests for reading in a GIFT format file, parsing to Pyslet structures, then generating GIFT format text.
+This is passing on manual tox; pending py2/py3 patch for [type error](https://github.com/anna-liao/pyslet/wiki/Code-issues-(2017Feb10)#issue-1-type-error-in-travis-ci-but-not-manual-tox) to pass Travis CI.
 
-Next is nesting feedback in the response elements.
+_(Updated Feb 15, 2017)_ GIFT parser can handle well-formed and valid GIFT format types: multiple choice, true-false, matching, fill-in-the-blank, numeric ranges.  See [examples](https://docs.moodle.org/32/en/GIFT_format#Format_symbols) as test input.
