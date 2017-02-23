@@ -7,7 +7,7 @@
 
 # What is Pyslet?
 
-[Pyslet](www.pyslet.org) is a Python package for Standards in Learning Education and Training (LET). It implements a number of LET-specific standards, including IMS QTI, Content Packaging and Basic LTI. It also includes support for some general standards, including the data access standard OData (see http://www.odata.org).
+[Pyslet](http://www.pyslet.org)  is a Python package for Standards in Learning Education and Training (LET). It implements a number of LET-specific standards, including IMS QTI, Content Packaging and Basic LTI. It also includes support for some general standards, including the data access standard OData (see http://www.odata.org).
 
 To bring some context for anyone that has taken the SAT, GRE, or TOEFL in the U.S., the Educational Testing Service (ETS) has been a contributing member in the IMS global consortium and key participant in the evolution of QTI.
 
